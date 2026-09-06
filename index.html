@@ -1,17 +1,20 @@
-<!DOCTYPE html>
+, <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Formulaire d'inscription à Akademi Dizay">
-    <meta name="theme-color" content="#0066ff">
+    <meta name="description" content="Formulaire d'inscription - Akademi Dizay">
 
     <title>Inscription | Akademi Dizay</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
 
     <style>
 
@@ -25,7 +28,6 @@
             --border: #dfe5ee;
             --white: #ffffff;
             --danger: #e53935;
-            --success: #16a34a;
         }
 
         * {
@@ -69,12 +71,14 @@
             position: sticky;
             top: 0;
             z-index: 100;
+
             background: #ffffff;
             border-bottom: 1px solid #edf0f5;
         }
 
         .header-content {
             min-height: 76px;
+
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -84,6 +88,7 @@
             display: flex;
             align-items: center;
             gap: 7px;
+
             font-size: 19px;
             letter-spacing: -0.5px;
         }
@@ -111,6 +116,7 @@
 
         .main {
             min-height: 100vh;
+
             padding: 70px 0 80px;
 
             background:
@@ -130,22 +136,29 @@
 
         .hero {
             max-width: 720px;
+
             margin: 0 auto 45px;
+
             text-align: center;
         }
 
         .hero-badge {
             display: inline-block;
+
             padding: 7px 14px;
             margin-bottom: 18px;
 
             background: rgba(255, 212, 0, 0.18);
+
             border: 1px solid rgba(255, 212, 0, 0.45);
+
             border-radius: 50px;
 
             color: #806800;
+
             font-size: 11px;
             font-weight: 800;
+
             letter-spacing: 1px;
         }
 
@@ -153,7 +166,9 @@
             margin-bottom: 18px;
 
             font-size: clamp(32px, 5vw, 52px);
+
             line-height: 1.1;
+
             letter-spacing: -2px;
         }
 
@@ -163,9 +178,11 @@
 
         .hero p {
             max-width: 600px;
+
             margin: auto;
 
             color: var(--gray);
+
             font-size: 16px;
         }
 
@@ -173,12 +190,15 @@
 
         .form-card {
             max-width: 900px;
+
             margin: auto;
 
             padding: 40px;
 
             background: var(--white);
+
             border: 1px solid #e6ebf2;
+
             border-radius: 24px;
 
             box-shadow:
@@ -187,6 +207,7 @@
 
         .form-header {
             padding-bottom: 28px;
+
             margin-bottom: 30px;
 
             border-bottom: 1px solid #edf0f5;
@@ -194,11 +215,13 @@
 
         .form-header h2 {
             margin-bottom: 7px;
+
             font-size: 25px;
         }
 
         .form-header p {
             color: var(--gray);
+
             font-size: 13px;
         }
 
@@ -206,12 +229,15 @@
 
         .form-grid {
             display: grid;
+
             grid-template-columns: repeat(2, 1fr);
+
             gap: 22px;
         }
 
         .field {
             display: flex;
+
             flex-direction: column;
         }
 
@@ -219,6 +245,7 @@
             margin-bottom: 8px;
 
             font-size: 13px;
+
             font-weight: 700;
         }
 
@@ -226,23 +253,29 @@
             color: var(--blue);
         }
 
-        .field label .optional {
-            color: #98a2b3;
-            font-weight: 500;
+        .optional {
+            color: #98a2b3 !important;
+
+            font-weight: 500 !important;
         }
 
         .field input {
             width: 100%;
+
             height: 52px;
 
             padding: 0 15px;
 
             background: #ffffff;
+
             border: 1px solid var(--border);
+
             border-radius: 11px;
+
             outline: none;
 
             color: var(--black);
+
             font-size: 14px;
 
             transition: 0.25s ease;
@@ -263,7 +296,7 @@
             border-color: var(--danger) !important;
         }
 
-        /* SECTION */
+        /* SECTIONS */
 
         .section {
             margin-top: 35px;
@@ -271,7 +304,9 @@
 
         .section-title {
             display: flex;
+
             align-items: center;
+
             gap: 7px;
 
             margin-bottom: 5px;
@@ -281,7 +316,7 @@
             font-size: 15px;
         }
 
-        .required-label {
+        .required {
             color: var(--blue);
         }
 
@@ -289,141 +324,31 @@
             margin-bottom: 15px;
 
             color: var(--gray);
-            font-size: 12px;
-        }
-
-        /* PHOTO */
-
-        .upload-area {
-            min-height: 210px;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            overflow: hidden;
-
-            background: #fafcff;
-            border: 2px dashed #cdd6e3;
-            border-radius: 16px;
-
-            text-align: center;
-
-            transition: 0.25s ease;
-        }
-
-        .upload-area:hover {
-            background: #f7faff;
-            border-color: var(--blue);
-        }
-
-        .upload-content {
-            padding: 30px;
-        }
-
-        .upload-icon {
-            width: 50px;
-            height: 50px;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            margin: 0 auto 13px;
-
-            background: rgba(0, 102, 255, 0.09);
-            border-radius: 50%;
-
-            color: var(--blue);
-            font-size: 28px;
-        }
-
-        .upload-content h4 {
-            margin-bottom: 4px;
-            font-size: 15px;
-        }
-
-        .upload-content p {
-            margin-bottom: 15px;
-
-            color: var(--gray);
-            font-size: 12px;
-        }
-
-        .upload-content button {
-            padding: 10px 17px;
-
-            border: 0;
-            border-radius: 8px;
-
-            background: var(--blue);
-            color: #ffffff;
 
             font-size: 12px;
-            font-weight: 700;
-
-            transition: 0.2s ease;
         }
 
-        .upload-content button:hover {
-            background: var(--blue-dark);
-        }
-
-        .preview-container {
-            width: 100%;
-            padding: 20px;
-
-            display: none;
-            align-items: center;
-            flex-direction: column;
-        }
-
-        .preview-container.active {
-            display: flex;
-        }
-
-        .preview-container img {
-            width: 145px;
-            height: 145px;
-
-            object-fit: cover;
-
-            margin-bottom: 15px;
-
-            border: 3px solid #ffffff;
-            border-radius: 14px;
-
-            box-shadow:
-                0 8px 25px rgba(0, 0, 0, 0.12);
-        }
-
-        .preview-container button {
-            padding: 8px 15px;
-
-            background: #fff5f5;
-            border: 1px solid #f0b4b4;
-            border-radius: 8px;
-
-            color: var(--danger);
-            font-size: 12px;
-        }
-
-        /* CHOICES */
+        /* PAYMENT */
 
         .choice-grid {
             display: grid;
+
             grid-template-columns: repeat(2, 1fr);
+
             gap: 14px;
         }
 
         .choice-card {
             position: relative;
+
             cursor: pointer;
         }
 
         .choice-card input {
             position: absolute;
+
             opacity: 0;
+
             pointer-events: none;
         }
 
@@ -431,13 +356,17 @@
             min-height: 76px;
 
             display: flex;
+
             justify-content: center;
+
             flex-direction: column;
 
             padding: 15px 18px;
 
             background: #ffffff;
+
             border: 1px solid var(--border);
+
             border-radius: 13px;
 
             transition: 0.2s ease;
@@ -445,11 +374,13 @@
 
         .choice-content strong {
             margin-bottom: 2px;
+
             font-size: 13px;
         }
 
         .choice-content small {
             color: var(--gray);
+
             font-size: 11px;
         }
 
@@ -459,6 +390,7 @@
 
         .choice-card input:checked + .choice-content {
             background: rgba(0, 102, 255, 0.05);
+
             border-color: var(--blue);
 
             box-shadow:
@@ -469,25 +401,51 @@
             color: var(--blue);
         }
 
+        /* TRANSACTION */
+
+        #transactionField {
+            display: none;
+
+            margin-top: 22px;
+        }
+
+        #transactionField.active {
+            display: flex;
+        }
+
+        .transaction-help {
+            margin-top: 6px;
+
+            color: var(--gray);
+
+            font-size: 11px;
+        }
+
         /* NOTICE */
 
         .notice {
             display: flex;
+
             gap: 14px;
 
             margin-top: 35px;
+
             padding: 18px;
 
             background: #fffbea;
+
             border: 1px solid #f4df78;
+
             border-radius: 13px;
         }
 
         .notice-line {
             width: 4px;
+
             min-width: 4px;
 
             border-radius: 10px;
+
             background: var(--yellow);
         }
 
@@ -499,24 +457,41 @@
             margin-top: 3px;
 
             color: #6b5d1a;
+
             font-size: 12px;
         }
 
-        /* SUBMIT */
+        /* ERROR */
+
+        .error {
+            min-height: 0;
+
+            margin-top: 5px;
+
+            color: var(--danger);
+
+            font-size: 11px;
+        }
+
+        /* BUTTON */
 
         .submit-btn {
             width: 100%;
+
             height: 56px;
 
             margin-top: 30px;
 
             background: var(--blue);
+
             border: none;
+
             border-radius: 12px;
 
             color: #ffffff;
 
             font-size: 14px;
+
             font-weight: 800;
 
             transition: 0.25s ease;
@@ -531,42 +506,37 @@
                 0 10px 25px rgba(0, 102, 255, 0.2);
         }
 
-        /* ERRORS */
-
-        .error {
-            min-height: 0;
-
-            margin-top: 5px;
-
-            color: var(--danger);
-            font-size: 11px;
-        }
-
         /* CONTACT */
 
         .contact-box {
             max-width: 900px;
+
             margin: 35px auto 0;
 
             padding: 35px;
 
             background: var(--black);
+
             border-radius: 20px;
 
             color: white;
+
             text-align: center;
         }
 
         .contact-box h3 {
             margin-bottom: 8px;
+
             font-size: 21px;
         }
 
         .contact-box p {
             max-width: 550px;
+
             margin: 0 auto 20px;
 
             color: #b9c1ce;
+
             font-size: 13px;
         }
 
@@ -574,17 +544,21 @@
             min-height: 46px;
 
             display: inline-flex;
+
             align-items: center;
+
             justify-content: center;
 
             padding: 0 22px;
 
             background: var(--yellow);
+
             border-radius: 9px;
 
             color: #111111;
 
             font-size: 12px;
+
             font-weight: 800;
 
             transition: 0.2s ease;
@@ -600,6 +574,7 @@
             padding: 25px 0;
 
             background: #ffffff;
+
             border-top: 1px solid #edf0f5;
 
             text-align: center;
@@ -607,88 +582,8 @@
 
         .footer p {
             color: #98a2b3;
+
             font-size: 11px;
-        }
-
-        /* MODAL */
-
-        .modal {
-            position: fixed;
-            inset: 0;
-
-            display: none;
-            align-items: center;
-            justify-content: center;
-
-            padding: 20px;
-
-            background: rgba(8, 15, 30, 0.65);
-
-            backdrop-filter: blur(5px);
-
-            z-index: 1000;
-        }
-
-        .modal.active {
-            display: flex;
-        }
-
-        .modal-content {
-            position: relative;
-
-            width: min(100%, 470px);
-
-            padding: 40px;
-
-            background: #ffffff;
-            border-radius: 20px;
-
-            text-align: center;
-
-            box-shadow:
-                0 30px 80px rgba(0, 0, 0, 0.2);
-        }
-
-        .close-modal {
-            position: absolute;
-            top: 14px;
-            right: 17px;
-
-            border: none;
-            background: transparent;
-
-            color: #667085;
-            font-size: 25px;
-        }
-
-        .success-icon {
-            width: 58px;
-            height: 58px;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            margin: 0 auto 18px;
-
-            background: rgba(22, 163, 74, 0.1);
-            border-radius: 50%;
-
-            color: var(--success);
-            font-size: 27px;
-            font-weight: 800;
-        }
-
-        .modal-content h2 {
-            margin-bottom: 10px;
-            font-size: 22px;
-        }
-
-        .modal-content p {
-            margin-bottom: 23px;
-
-            color: var(--gray);
-            font-size: 13px;
         }
 
         /* MOBILE */
@@ -717,6 +612,7 @@
 
             .hero h1 {
                 font-size: 34px;
+
                 letter-spacing: -1.2px;
             }
 
@@ -726,11 +622,13 @@
 
             .form-card {
                 padding: 24px 18px;
+
                 border-radius: 18px;
             }
 
             .form-grid {
                 grid-template-columns: 1fr;
+
                 gap: 18px;
             }
 
@@ -740,10 +638,6 @@
 
             .contact-box {
                 padding: 28px 20px;
-            }
-
-            .modal-content {
-                padding: 35px 22px;
             }
         }
 
@@ -769,6 +663,7 @@
     </style>
 </head>
 
+
 <body>
 
     <header class="header">
@@ -781,7 +676,8 @@
             </div>
 
             <div class="header-contact">
-                WhatsApp : <strong>+509 4005-2773</strong>
+                WhatsApp :
+                <strong>+509 4005-2773</strong>
             </div>
 
         </div>
@@ -805,7 +701,7 @@
                 </h1>
 
                 <p>
-                    Remplissez le formulaire ci-dessous avec vos informations
+                    Remplissez correctement le formulaire ci-dessous
                     pour effectuer votre inscription.
                 </p>
 
@@ -821,7 +717,7 @@
                     </h2>
 
                     <p>
-                        Tous les champs marqués d'un astérisque sont obligatoires.
+                        Tous les champs obligatoires doivent être remplis.
                     </p>
 
                 </div>
@@ -842,7 +738,6 @@
                                 id="fullName"
                                 placeholder="Entrez votre nom complet"
                                 autocomplete="name"
-                                required
                             >
 
                             <small
@@ -864,7 +759,6 @@
                                 id="phone"
                                 placeholder="Ex : 40000000"
                                 autocomplete="tel"
-                                required
                             >
 
                             <small
@@ -886,7 +780,6 @@
                                 id="email"
                                 placeholder="exemple@email.com"
                                 autocomplete="email"
-                                required
                             >
 
                             <small
@@ -907,7 +800,6 @@
                                 type="tel"
                                 id="natcashNumber"
                                 placeholder="Numéro utilisé pour le paiement"
-                                required
                             >
 
                             <small
@@ -928,7 +820,6 @@
                                 type="text"
                                 id="natcashName"
                                 placeholder="Nom indiqué sur NatCash"
-                                required
                             >
 
                             <small
@@ -962,97 +853,7 @@
                     </div>
 
 
-                    <div class="section">
-
-                        <div class="section-title">
-
-                            <h3>
-                                Photo professionnelle
-                            </h3>
-
-                            <span class="required-label">
-                                *
-                            </span>
-
-                        </div>
-
-
-                        <p class="section-description">
-                            Cette photo sera utilisée pour la création de votre badge.
-                        </p>
-
-
-                        <div
-                            class="upload-area"
-                            id="uploadArea"
-                        >
-
-                            <input
-                                type="file"
-                                id="photo"
-                                accept="image/jpeg,image/png,image/jpg"
-                                hidden
-                                required
-                            >
-
-
-                            <div
-                                class="upload-content"
-                                id="uploadContent"
-                            >
-
-                                <div class="upload-icon">
-                                    +
-                                </div>
-
-                                <h4>
-                                    Ajouter votre photo
-                                </h4>
-
-                                <p>
-                                    JPG, JPEG ou PNG — Maximum 5 MB
-                                </p>
-
-                                <button
-                                    type="button"
-                                    id="choosePhoto"
-                                >
-                                    Choisir une photo
-                                </button>
-
-                            </div>
-
-
-                            <div
-                                class="preview-container"
-                                id="previewContainer"
-                            >
-
-                                <img
-                                    id="photoPreview"
-                                    src=""
-                                    alt="Aperçu de la photo"
-                                >
-
-                                <button
-                                    type="button"
-                                    id="removePhoto"
-                                >
-                                    Supprimer la photo
-                                </button>
-
-                            </div>
-
-                        </div>
-
-
-                        <small
-                            class="error"
-                            id="photoError"
-                        ></small>
-
-                    </div>
-
+                    <!-- SEXE -->
 
                     <div class="section">
 
@@ -1062,7 +863,7 @@
                                 Sexe
                             </h3>
 
-                            <span class="required-label">
+                            <span class="required">
                                 *
                             </span>
 
@@ -1077,7 +878,6 @@
                                     type="radio"
                                     name="gender"
                                     value="Femme"
-                                    required
                                 >
 
                                 <span class="choice-content">
@@ -1101,7 +901,6 @@
                                     type="radio"
                                     name="gender"
                                     value="Homme"
-                                    required
                                 >
 
                                 <span class="choice-content">
@@ -1129,6 +928,8 @@
                     </div>
 
 
+                    <!-- PAYMENT -->
+
                     <div class="section">
 
                         <div class="section-title">
@@ -1137,7 +938,7 @@
                                 Statut du paiement
                             </h3>
 
-                            <span class="required-label">
+                            <span class="required">
                                 *
                             </span>
 
@@ -1152,7 +953,6 @@
                                     type="radio"
                                     name="payment"
                                     value="J'ai déjà payé"
-                                    required
                                 >
 
                                 <span class="choice-content">
@@ -1176,7 +976,6 @@
                                     type="radio"
                                     name="payment"
                                     value="Je n'ai pas encore payé"
-                                    required
                                 >
 
                                 <span class="choice-content">
@@ -1201,8 +1000,43 @@
                             id="paymentError"
                         ></small>
 
+
+                        <!-- TRANSACTION CODE -->
+
+                        <div
+                            class="field"
+                            id="transactionField"
+                        >
+
+                            <label for="transactionCode">
+
+                                Transcode de transaction
+                                <span>*</span>
+
+                            </label>
+
+                            <input
+                                type="text"
+                                id="transactionCode"
+                                placeholder="Entrez le transcode de votre transaction"
+                                autocomplete="off"
+                            >
+
+                            <p class="transaction-help">
+                                Ce code nous permettra de vérifier votre paiement.
+                            </p>
+
+                            <small
+                                class="error"
+                                id="transactionError"
+                            ></small>
+
+                        </div>
+
                     </div>
 
+
+                    <!-- IMPORTANT -->
 
                     <div class="notice">
 
@@ -1215,9 +1049,11 @@
                             </strong>
 
                             <p>
-                                Après l'envoi du formulaire, vous devrez envoyer
-                                votre photo professionnelle directement sur
-                                WhatsApp afin que nous puissions préparer votre badge.
+                                Vérifiez attentivement toutes vos informations
+                                avant d'envoyer votre inscription. Si vous avez
+                                déjà effectué le paiement, assurez-vous que le
+                                transcode de transaction est correct afin que
+                                nous puissions vérifier votre paiement.
                             </p>
 
                         </div>
@@ -1236,6 +1072,8 @@
 
             </section>
 
+
+            <!-- CONTACT -->
 
             <section class="contact-box">
 
@@ -1277,211 +1115,90 @@
     </footer>
 
 
-    <div
-        class="modal"
-        id="successModal"
-    >
-
-        <div class="modal-content">
-
-            <button
-                class="close-modal"
-                id="closeModal"
-                type="button"
-            >
-                ×
-            </button>
-
-
-            <div class="success-icon">
-                ✓
-            </div>
-
-
-            <h2>
-                Inscription préparée
-            </h2>
-
-
-            <p>
-                Vos informations sont prêtes à être envoyées sur WhatsApp.
-                Après l'envoi, n'oubliez pas d'envoyer votre photo professionnelle
-                dans la conversation.
-            </p>
-
-
-            <a
-                href="#"
-                id="whatsappLink"
-                class="whatsapp-btn"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Continuer sur WhatsApp
-            </a>
-
-        </div>
-
-    </div>
-
-
     <script>
 
         const form =
-            document.getElementById("registrationForm");
-
-        const photoInput =
-            document.getElementById("photo");
-
-        const choosePhoto =
-            document.getElementById("choosePhoto");
-
-        const uploadContent =
-            document.getElementById("uploadContent");
-
-        const previewContainer =
-            document.getElementById("previewContainer");
-
-        const photoPreview =
-            document.getElementById("photoPreview");
-
-        const removePhoto =
-            document.getElementById("removePhoto");
-
-        const successModal =
-            document.getElementById("successModal");
-
-        const closeModal =
-            document.getElementById("closeModal");
-
-        const whatsappLink =
-            document.getElementById("whatsappLink");
+            document.getElementById(
+                "registrationForm"
+            );
 
 
-        const WHATSAPP_NUMBER =
+        const paymentInputs =
+            document.querySelectorAll(
+                'input[name="payment"]'
+            );
+
+
+        const transactionField =
+            document.getElementById(
+                "transactionField"
+            );
+
+
+        const transactionInput =
+            document.getElementById(
+                "transactionCode"
+            );
+
+
+        const whatsappNumber =
             "50940052773";
 
 
-        /* PHOTO */
+        /* SHOW / HIDE TRANSACTION FIELD */
 
-        choosePhoto.addEventListener(
-            "click",
-            function () {
+        paymentInputs.forEach(
+            function (input) {
 
-                photoInput.click();
+                input.addEventListener(
+                    "change",
+                    function () {
 
-            }
-        );
+                        if (
+                            input.value ===
+                            "J'ai déjà payé"
+                        ) {
 
+                            transactionField.classList.add(
+                                "active"
+                            );
 
-        photoInput.addEventListener(
-            "change",
-            function () {
+                            transactionInput.required =
+                                true;
 
-                const file =
-                    photoInput.files[0];
+                        } else {
 
-                if (!file) {
-                    return;
-                }
+                            transactionField.classList.remove(
+                                "active"
+                            );
 
+                            transactionInput.required =
+                                false;
 
-                const allowedTypes = [
-                    "image/jpeg",
-                    "image/jpg",
-                    "image/png"
-                ];
+                            transactionInput.value =
+                                "";
 
+                            clearError(
+                                "transactionError"
+                            );
 
-                const maxSize =
-                    5 * 1024 * 1024;
+                        }
 
-
-                if (!allowedTypes.includes(file.type)) {
-
-                    showError(
-                        "photoError",
-                        "Veuillez sélectionner une image JPG, JPEG ou PNG."
-                    );
-
-                    photoInput.value = "";
-
-                    return;
-                }
-
-
-                if (file.size > maxSize) {
-
-                    showError(
-                        "photoError",
-                        "La photo ne doit pas dépasser 5 MB."
-                    );
-
-                    photoInput.value = "";
-
-                    return;
-                }
-
-
-                clearError("photoError");
-
-
-                const reader =
-                    new FileReader();
-
-
-                reader.onload =
-                    function (event) {
-
-                        photoPreview.src =
-                            event.target.result;
-
-                        uploadContent.style.display =
-                            "none";
-
-                        previewContainer.classList.add(
-                            "active"
-                        );
-
-                    };
-
-
-                reader.readAsDataURL(file);
-
-            }
-        );
-
-
-        /* REMOVE PHOTO */
-
-        removePhoto.addEventListener(
-            "click",
-            function () {
-
-                photoInput.value = "";
-
-                photoPreview.src = "";
-
-                previewContainer.classList.remove(
-                    "active"
+                    }
                 );
 
-                uploadContent.style.display =
-                    "block";
-
-                clearError("photoError");
-
             }
         );
 
 
-        /* FORM */
+        /* FORM SUBMIT */
 
         form.addEventListener(
             "submit",
             function (event) {
 
                 event.preventDefault();
+
 
                 clearAllErrors();
 
@@ -1528,23 +1245,25 @@
                         .trim();
 
 
-                const genderElement =
+                const transactionCode =
+                    transactionInput
+                        .value
+                        .trim();
+
+
+                const gender =
                     document.querySelector(
                         'input[name="gender"]:checked'
                     );
 
 
-                const paymentElement =
+                const payment =
                     document.querySelector(
                         'input[name="payment"]:checked'
                     );
 
 
-                const photo =
-                    photoInput.files[0];
-
-
-                let isValid = true;
+                let valid = true;
 
 
                 /* NAME */
@@ -1556,29 +1275,36 @@
                         "Veuillez entrer votre nom complet."
                     );
 
-                    markInputError("fullName");
+                    markInputError(
+                        "fullName"
+                    );
 
-                    isValid = false;
+                    valid = false;
 
                 }
 
 
                 /* PHONE */
 
-                const phoneClean =
-                    phone.replace(/\D/g, "");
+                const cleanPhone =
+                    phone.replace(
+                        /\D/g,
+                        ""
+                    );
 
 
-                if (phoneClean.length < 8) {
+                if (cleanPhone.length < 8) {
 
                     showError(
                         "phoneError",
                         "Veuillez entrer un numéro de téléphone valide."
                     );
 
-                    markInputError("phone");
+                    markInputError(
+                        "phone"
+                    );
 
-                    isValid = false;
+                    valid = false;
 
                 }
 
@@ -1589,27 +1315,36 @@
                     /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 
-                if (!emailRegex.test(email)) {
+                if (
+                    !emailRegex.test(email)
+                ) {
 
                     showError(
                         "emailError",
                         "Veuillez entrer une adresse e-mail valide."
                     );
 
-                    markInputError("email");
+                    markInputError(
+                        "email"
+                    );
 
-                    isValid = false;
+                    valid = false;
 
                 }
 
 
                 /* NATCASH */
 
-                const natcashClean =
-                    natcashNumber.replace(/\D/g, "");
+                const cleanNatcash =
+                    natcashNumber.replace(
+                        /\D/g,
+                        ""
+                    );
 
 
-                if (natcashClean.length < 8) {
+                if (
+                    cleanNatcash.length < 8
+                ) {
 
                     showError(
                         "natcashNumberError",
@@ -1620,14 +1355,16 @@
                         "natcashNumber"
                     );
 
-                    isValid = false;
+                    valid = false;
 
                 }
 
 
                 /* NATCASH NAME */
 
-                if (natcashName.length < 2) {
+                if (
+                    natcashName.length < 2
+                ) {
 
                     showError(
                         "natcashNameError",
@@ -1638,54 +1375,70 @@
                         "natcashName"
                     );
 
-                    isValid = false;
-
-                }
-
-
-                /* PHOTO */
-
-                if (!photo) {
-
-                    showError(
-                        "photoError",
-                        "Veuillez ajouter votre photo professionnelle."
-                    );
-
-                    isValid = false;
+                    valid = false;
 
                 }
 
 
                 /* GENDER */
 
-                if (!genderElement) {
+                if (!gender) {
 
                     showError(
                         "genderError",
                         "Veuillez sélectionner votre sexe."
                     );
 
-                    isValid = false;
+                    valid = false;
 
                 }
 
 
                 /* PAYMENT */
 
-                if (!paymentElement) {
+                if (!payment) {
 
                     showError(
                         "paymentError",
                         "Veuillez sélectionner votre statut de paiement."
                     );
 
-                    isValid = false;
+                    valid = false;
 
                 }
 
 
-                if (!isValid) {
+                /* TRANSACTION */
+
+                if (
+                    payment &&
+                    payment.value ===
+                    "J'ai déjà payé"
+                ) {
+
+                    if (
+                        transactionCode.length < 3
+                    ) {
+
+                        showError(
+                            "transactionError",
+                            "Veuillez entrer le transcode de votre transaction."
+                        );
+
+                        markInputError(
+                            "transactionCode"
+                        );
+
+                        valid = false;
+
+                    }
+
+                }
+
+
+                /* STOP IF INVALID */
+
+                if (!valid) {
 
                     const firstError =
                         document.querySelector(
@@ -1707,15 +1460,13 @@
                 }
 
 
-                /* VALUES */
+                /* PAYMENT VALUE */
 
-                const gender =
-                    genderElement.value;
+                const paymentValue =
+                    payment.value;
 
 
-                const payment =
-                    paymentElement.value;
-
+                /* REFERRAL */
 
                 const referralValue =
                     referral.length > 0
@@ -1723,10 +1474,20 @@
                         : "Non renseigné";
 
 
+                /* TRANSACTION */
+
+                const transactionValue =
+                    paymentValue ===
+                    "J'ai déjà payé"
+                        ? transactionCode
+                        : "Non applicable";
+
+
                 /* WHATSAPP MESSAGE */
 
-                const message = `
-INSCRIPTION - AKADEMI DIZAY
+                const message =
+
+`INSCRIPTION - AKADEMI DIZAY
 
 Nom complet : ${fullName}
 
@@ -1738,93 +1499,49 @@ Numéro NatCash : ${natcashNumber}
 
 Nom sur NatCash : ${natcashName}
 
-Sexe : ${gender}
+Sexe : ${gender.value}
 
-Statut du paiement : ${payment}
+Statut du paiement : ${paymentValue}
+
+Transcode de transaction : ${transactionValue}
 
 Code agent / parrainage : ${referralValue}
 
-Photo professionnelle : À envoyer directement sur WhatsApp.
-
-Je viens de remplir le formulaire d'inscription. Je vais également envoyer ma photo professionnelle dans cette conversation pour la création de mon badge.
-                `.trim();
+Je viens de remplir le formulaire d'inscription. Merci de vérifier mes informations et mon paiement si nécessaire.`;
 
 
-                const encodedMessage =
-                    encodeURIComponent(message);
-
+                /* CREATE WHATSAPP URL */
 
                 const whatsappURL =
                     "https://wa.me/" +
-                    WHATSAPP_NUMBER +
+                    whatsappNumber +
                     "?text=" +
-                    encodedMessage;
-
-
-                whatsappLink.href =
-                    whatsappURL;
-
-
-                successModal.classList.add(
-                    "active"
-                );
-
-
-                setTimeout(
-                    function () {
-
-                        window.open(
-                            whatsappURL,
-                            "_blank",
-                            "noopener,noreferrer"
-                        );
-
-                    },
-                    700
-                );
-
-            }
-        );
-
-
-        /* MODAL */
-
-        closeModal.addEventListener(
-            "click",
-            function () {
-
-                successModal.classList.remove(
-                    "active"
-                );
-
-            }
-        );
-
-
-        successModal.addEventListener(
-            "click",
-            function (event) {
-
-                if (
-                    event.target === successModal
-                ) {
-
-                    successModal.classList.remove(
-                        "active"
+                    encodeURIComponent(
+                        message
                     );
 
-                }
+
+                /* OPEN WHATSAPP */
+
+                window.location.href =
+                    whatsappURL;
 
             }
         );
 
 
-        /* ERRORS */
+        /* FUNCTIONS */
 
-        function showError(id, message) {
+        function showError(
+            id,
+            message
+        ) {
 
             const element =
-                document.getElementById(id);
+                document.getElementById(
+                    id
+                );
+
 
             if (element) {
 
@@ -1839,11 +1556,15 @@ Je viens de remplir le formulaire d'inscription. Je vais également envoyer ma p
         function clearError(id) {
 
             const element =
-                document.getElementById(id);
+                document.getElementById(
+                    id
+                );
+
 
             if (element) {
 
-                element.textContent = "";
+                element.textContent =
+                    "";
 
             }
 
@@ -1853,7 +1574,10 @@ Je viens de remplir le formulaire d'inscription. Je vais également envoyer ma p
         function markInputError(id) {
 
             const input =
-                document.getElementById(id);
+                document.getElementById(
+                    id
+                );
+
 
             if (input) {
 
@@ -1868,54 +1592,26 @@ Je viens de remplir le formulaire d'inscription. Je vais également envoyer ma p
 
         function clearAllErrors() {
 
-            const errors =
-                document.querySelectorAll(
+            document
+                .querySelectorAll(
                     ".error"
+                )
+                .forEach(
+                    function (error) {
+
+                        error.textContent =
+                            "";
+
+                    }
                 );
 
 
-            errors.forEach(
-                function (error) {
-
-                    error.textContent = "";
-
-                }
-            );
-
-
-            const inputs =
-                document.querySelectorAll(
+            document
+                .querySelectorAll(
                     "input"
-                );
-
-
-            inputs.forEach(
-                function (input) {
-
-                    input.classList.remove(
-                        "input-error"
-                    );
-
-                }
-            );
-
-        }
-
-
-        /* CLEAR INPUT ERRORS */
-
-        const textInputs =
-            document.querySelectorAll(
-                'input[type="text"], input[type="tel"], input[type="email"]'
-            );
-
-
-        textInputs.forEach(
-            function (input) {
-
-                input.addEventListener(
-                    "input",
-                    function () {
+                )
+                .forEach(
+                    function (input) {
 
                         input.classList.remove(
                             "input-error"
@@ -1924,10 +1620,33 @@ Je viens de remplir le formulaire d'inscription. Je vais également envoyer ma p
                     }
                 );
 
-            }
-        );
+        }
+
+
+        /* REMOVE ERROR WHILE TYPING */
+
+        document
+            .querySelectorAll(
+                "input"
+            )
+            .forEach(
+                function (input) {
+
+                    input.addEventListener(
+                        "input",
+                        function () {
+
+                            input.classList.remove(
+                                "input-error"
+                            );
+
+                        }
+                    );
+
+                }
+            );
 
     </script>
 
 </body>
-</html>
+</html>                           "
